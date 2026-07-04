@@ -2,6 +2,17 @@
 
 A long-short momentum strategy that ranks stocks by past performance and tests whether recent winners continue to outperform recent losers.
 
+## Summary
+
+This project implements the classic 12–1 cross-sectional momentum strategy of Jegadeesh & Titman (1993) using Python.
+
+Key features include:
+- Monthly signal generation with one-month signal lag to avoid lookahead bias
+- Dollar-neutral long-short portfolio construction
+- Risk-adjusted performance evaluation (Sharpe ratio, drawdown, turnover)
+- Benchmark comparison against the S&P 500
+- Discussion of practical limitations including survivorship bias and transaction costs
+
 ## What is Momentum Investing?
 
 Momentum investing is based on the idea that stocks that have performed well recently tend to continue outperforming, while stocks that have performed poorly tend to continue underperforming. Rather than identifying undervalued companies, momentum investors focus on the persistence of market trends — buying recent winners and shorting recent losers. This strategy is based on the academic momentum factor first documented by Jegadeesh and Titman (1993).
